@@ -7,5 +7,5 @@ public class Book
     public string Isbn { get; set; } = string.Empty;
     public int PublishedYear { set; get; } 
     public int AuthorId { get; set; } 
-    public Authors Author { get; set; } = null!;
+    public Author Author { get; set; } = null!;
 }

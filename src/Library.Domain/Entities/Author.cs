@@ -1,6 +1,6 @@
 namespace Library.Domain.Entities;
 
-public class Authors
+public class Author
 {
     
     public int Id { get; set; }
