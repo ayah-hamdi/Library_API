@@ -88,6 +88,43 @@
         "frameworkReferences": [
           "Microsoft.AspNetCore.App"
         ]
+      },
+      "Library.Application/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "Library.Domain": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Library.Application.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Library.Application.dll": {}
+        }
+      },
+      "Library.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/Library.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Library.Domain.dll": {}
+        }
+      },
+      "Library.Infrastructure/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "Library.Application": "1.0.0",
+          "Library.Domain": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Library.Infrastructure.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Library.Infrastructure.dll": {}
+        }
       }
     }
   },
@@ -439,10 +476,28 @@
         "swashbuckle.aspnetcore.swaggerui.6.6.2.nupkg.sha512",
         "swashbuckle.aspnetcore.swaggerui.nuspec"
       ]
+    },
+    "Library.Application/1.0.0": {
+      "type": "project",
+      "path": "../Library.Application/Library.Application.csproj",
+      "msbuildProject": "../Library.Application/Library.Application.csproj"
+    },
+    "Library.Domain/1.0.0": {
+      "type": "project",
+      "path": "../Library.Domain/Library.Domain.csproj",
+      "msbuildProject": "../Library.Domain/Library.Domain.csproj"
+    },
+    "Library.Infrastructure/1.0.0": {
+      "type": "project",
+      "path": "../Library.Infrastructure/Library.Infrastructure.csproj",
+      "msbuildProject": "../Library.Infrastructure/Library.Infrastructure.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net8.0": [
+      "/Users/apple/RiderProjects/Library_API/src/Infrasructure/Library.Infrastructure.csproj",
+      "Library.Application >= 1.0.0",
+      "Library.Infrastructure >= 1.0.0",
       "Swashbuckle.AspNetCore >= 6.6.2"
     ]
   },
@@ -469,8 +524,19 @@
       },
       "frameworks": {
         "net8.0": {
+          "framework": "net8.0",
           "targetAlias": "net8.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "/Users/apple/RiderProjects/Library_API/src/Infrasructure/Library.Infrastructure.csproj": {
+              "projectPath": "/Users/apple/RiderProjects/Library_API/src/Infrasructure/Library.Infrastructure.csproj"
+            },
+            "/Users/apple/RiderProjects/Library_API/src/Library.Application/Library.Application.csproj": {
+              "projectPath": "/Users/apple/RiderProjects/Library_API/src/Library.Application/Library.Application.csproj"
+            },
+            "/Users/apple/RiderProjects/Library_API/src/Library.Infrastructure/Library.Infrastructure.csproj": {
+              "projectPath": "/Users/apple/RiderProjects/Library_API/src/Library.Infrastructure/Library.Infrastructure.csproj"
+            }
+          }
         }
       },
       "warningProperties": {
@@ -486,6 +552,7 @@
     },
     "frameworks": {
       "net8.0": {
+        "framework": "net8.0",
         "targetAlias": "net8.0",
         "dependencies": {
           "Swashbuckle.AspNetCore": {
@@ -515,5 +582,16 @@
         "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.428/PortableRuntimeIdentifierGraph.json"
       }
     }
-  }
+  },
+  "logs": [
+    {
+      "code": "NU1104",
+      "level": "Error",
+      "message": "Unable to find project '/Users/apple/RiderProjects/Library_API/src/Infrasructure/Library.Infrastructure.csproj'. Check that the project reference is valid and that the project file exists.",
+      "libraryId": "/Users/apple/RiderProjects/Library_API/src/Infrasructure/Library.Infrastructure.csproj",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    }
+  ]
 }

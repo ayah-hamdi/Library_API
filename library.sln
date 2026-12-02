@@ -11,6 +11,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Library.Domain", "src\Libra
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Library.Application", "src\Library.Application\Library.Application.csproj", "{0B9DB8BC-B078-41B6-93D4-B7E8C044DFC7}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Library.Infrastructure", "src\Library.Infrastructure\Library.Infrastructure.csproj", "{8FE5D6DD-31B4-49AA-8586-CD2AE2B8B0CF}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -32,10 +34,15 @@ Global
 		{0B9DB8BC-B078-41B6-93D4-B7E8C044DFC7}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{0B9DB8BC-B078-41B6-93D4-B7E8C044DFC7}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{0B9DB8BC-B078-41B6-93D4-B7E8C044DFC7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8FE5D6DD-31B4-49AA-8586-CD2AE2B8B0CF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8FE5D6DD-31B4-49AA-8586-CD2AE2B8B0CF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8FE5D6DD-31B4-49AA-8586-CD2AE2B8B0CF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8FE5D6DD-31B4-49AA-8586-CD2AE2B8B0CF}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{E6C6F76B-9F7F-44F5-B217-2C2856E3253C} = {7BADA1DB-02EA-43D6-BFEA-29B20C25AE01}
 		{C13D7BB3-A991-4441-98B1-1F5E3AFD9BFB} = {7BADA1DB-02EA-43D6-BFEA-29B20C25AE01}
 		{0B9DB8BC-B078-41B6-93D4-B7E8C044DFC7} = {7BADA1DB-02EA-43D6-BFEA-29B20C25AE01}
+		{8FE5D6DD-31B4-49AA-8586-CD2AE2B8B0CF} = {7BADA1DB-02EA-43D6-BFEA-29B20C25AE01}
 	EndGlobalSection
 EndGlobal

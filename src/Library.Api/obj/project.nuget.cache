@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "dgSpecHash": "6K1dcJDSpNc=",
-  "success": true,
+  "dgSpecHash": "Pxmk9IcEEMA=",
+  "success": false,
   "projectFilePath": "/Users/apple/RiderProjects/Library_API/src/Library.Api/Library.Api.csproj",
   "expectedPackageFiles": [
     "/Users/apple/.nuget/packages/microsoft.extensions.apidescription.server/6.0.5/microsoft.extensions.apidescription.server.6.0.5.nupkg.sha512",
@@ -11,5 +11,17 @@
     "/Users/apple/.nuget/packages/swashbuckle.aspnetcore.swaggergen/6.6.2/swashbuckle.aspnetcore.swaggergen.6.6.2.nupkg.sha512",
     "/Users/apple/.nuget/packages/swashbuckle.aspnetcore.swaggerui/6.6.2/swashbuckle.aspnetcore.swaggerui.6.6.2.nupkg.sha512"
   ],
-  "logs": []
+  "logs": [
+    {
+      "code": "NU1104",
+      "level": "Error",
+      "message": "Unable to find project '/Users/apple/RiderProjects/Library_API/src/Infrasructure/Library.Infrastructure.csproj'. Check that the project reference is valid and that the project file exists.",
+      "projectPath": "/Users/apple/RiderProjects/Library_API/src/Library.Api/Library.Api.csproj",
+      "filePath": "/Users/apple/RiderProjects/Library_API/src/Library.Api/Library.Api.csproj",
+      "libraryId": "/Users/apple/RiderProjects/Library_API/src/Infrasructure/Library.Infrastructure.csproj",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    }
+  ]
 }
