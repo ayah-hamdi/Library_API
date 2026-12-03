@@ -35,12 +35,17 @@ public class BookService : IBookService
         return ServiceResult<BookResponce>.Success(MapToResponse(book));
     }
 
-   public async Task<ServiceResult<BookResponce>> CreateAsync(CreateBookRequest request, CancellationToken cancellationToken = default)
+    public async Task<ServiceResult<BookResponce>> CreateAsync(CreateBookRequest request, CancellationToken cancellationToken = default)
     {
+        if (request.PublishedYear > DateTime.UtcNow.Year)
+        {
+            return ServiceResult<BookResponce>.Fail(ServiceError.Validation, "Published year cannot be in the future.");
+        }
+
         var authorExists = await _authorRepository.ExistsAsync(request.AuthorId, cancellationToken);
         if (!authorExists)
         {
-            return ServiceResult<BookResponce>.Fail(ServiceError.NotFound, "Author not found.");
+            return ServiceResult<BookResponce>.Fail(ServiceError.Validation, "Author does not exist.");
         }
 
         var isbnExists = await _bookRepository.IsbnExistsAsync(request.Isbn, null, cancellationToken);
@@ -94,18 +99,6 @@ public class BookService : IBookService
         return ServiceResult<bool>.Success(true);
     }
 
-    private static BookResponce MapToResponse(Book book)
-    {
-        return new BookResponce
-        {
-            Id = book.Id,
-            Title = book.Title,
-            Isbn = book.Isbn,
-            PublishedYear = book.PublishedYear,
-            AuthorId = book.AuthorId,
-            AuthorName = book.Author?.Name ?? string.Empty
-        };
-    }
     public async Task<ServiceResult<bool>> DeleteAsync(int id, CancellationToken cancellationToken = default)
     {
         var book = await _bookRepository.GetByIdAsync(id, cancellationToken);
@@ -117,5 +110,18 @@ public class BookService : IBookService
         await _bookRepository.DeleteAsync(book, cancellationToken);
 
         return ServiceResult<bool>.Success(true);
+    }
+
+    private static BookResponce MapToResponse(Book book)
+    {
+        return new BookResponce
+        {
+            Id = book.Id,
+            Title = book.Title,
+            Isbn = book.Isbn,
+            PublishedYear = book.PublishedYear,
+            AuthorId = book.AuthorId,
+            AuthorName = book.Author?.Name ?? string.Empty
+        };
     }
 }

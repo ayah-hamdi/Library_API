@@ -4,14 +4,76 @@
     "/Users/apple/RiderProjects/Library_API/tests/Library.Application.Tests/Library.Application.Tests.csproj": {}
   },
   "projects": {
-    "/Users/apple/RiderProjects/Library_API/tests/Library.Application.Tests/Library.Application.Tests.csproj": {
+    "/Users/apple/RiderProjects/Library_API/src/Library.Application/Library.Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/apple/RiderProjects/Library_API/tests/Library.Application.Tests/Library.Application.Tests.csproj",
-        "projectName": "Library.Application.Tests",
-        "projectPath": "/Users/apple/RiderProjects/Library_API/tests/Library.Application.Tests/Library.Application.Tests.csproj",
+        "projectUniqueName": "/Users/apple/RiderProjects/Library_API/src/Library.Application/Library.Application.csproj",
+        "projectName": "Library.Application",
+        "projectPath": "/Users/apple/RiderProjects/Library_API/src/Library.Application/Library.Application.csproj",
         "packagesPath": "/Users/apple/.nuget/packages/",
-        "outputPath": "/Users/apple/RiderProjects/Library_API/tests/Library.Application.Tests/obj/",
+        "outputPath": "/Users/apple/RiderProjects/Library_API/src/Library.Application/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/apple/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/apple/RiderProjects/Library_API/src/Library.Domain/Library.Domain.csproj": {
+                "projectPath": "/Users/apple/RiderProjects/Library_API/src/Library.Domain/Library.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.428/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/apple/RiderProjects/Library_API/src/Library.Domain/Library.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/apple/RiderProjects/Library_API/src/Library.Domain/Library.Domain.csproj",
+        "projectName": "Library.Domain",
+        "projectPath": "/Users/apple/RiderProjects/Library_API/src/Library.Domain/Library.Domain.csproj",
+        "packagesPath": "/Users/apple/.nuget/packages/",
+        "outputPath": "/Users/apple/RiderProjects/Library_API/src/Library.Domain/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/apple/.nuget/NuGet/NuGet.Config"
@@ -42,10 +104,160 @@
       "frameworks": {
         "net8.0": {
           "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.428/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/apple/RiderProjects/Library_API/src/Library.Infrastructure/Library.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/apple/RiderProjects/Library_API/src/Library.Infrastructure/Library.Infrastructure.csproj",
+        "projectName": "Library.Infrastructure",
+        "projectPath": "/Users/apple/RiderProjects/Library_API/src/Library.Infrastructure/Library.Infrastructure.csproj",
+        "packagesPath": "/Users/apple/.nuget/packages/",
+        "outputPath": "/Users/apple/RiderProjects/Library_API/src/Library.Infrastructure/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/apple/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/apple/RiderProjects/Library_API/src/Library.Application/Library.Application.csproj": {
+                "projectPath": "/Users/apple/RiderProjects/Library_API/src/Library.Application/Library.Application.csproj"
+              },
+              "/Users/apple/RiderProjects/Library_API/src/Library.Domain/Library.Domain.csproj": {
+                "projectPath": "/Users/apple/RiderProjects/Library_API/src/Library.Domain/Library.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
           "dependencies": {
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.10, )"
+            },
+            "Npgsql.EntityFrameworkCore.PostgreSQL": {
+              "target": "Package",
+              "version": "[8.0.10, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.428/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/apple/RiderProjects/Library_API/tests/Library.Application.Tests/Library.Application.Tests.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/apple/RiderProjects/Library_API/tests/Library.Application.Tests/Library.Application.Tests.csproj",
+        "projectName": "Library.Application.Tests",
+        "projectPath": "/Users/apple/RiderProjects/Library_API/tests/Library.Application.Tests/Library.Application.Tests.csproj",
+        "packagesPath": "/Users/apple/.nuget/packages/",
+        "outputPath": "/Users/apple/RiderProjects/Library_API/tests/Library.Application.Tests/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/apple/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/apple/RiderProjects/Library_API/src/Library.Application/Library.Application.csproj": {
+                "projectPath": "/Users/apple/RiderProjects/Library_API/src/Library.Application/Library.Application.csproj"
+              },
+              "/Users/apple/RiderProjects/Library_API/src/Library.Infrastructure/Library.Infrastructure.csproj": {
+                "projectPath": "/Users/apple/RiderProjects/Library_API/src/Library.Infrastructure/Library.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.Logging.Abstractions": {
+              "target": "Package",
+              "version": "[11.0.0, )"
+            },
             "Microsoft.NET.Test.Sdk": {
               "target": "Package",
               "version": "[17.8.0, )"
+            },
+            "NSubstitute": {
+              "target": "Package",
+              "version": "[6.2.0, )"
             },
             "coverlet.collector": {
               "target": "Package",
