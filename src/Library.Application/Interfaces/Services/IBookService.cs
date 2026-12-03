@@ -22,7 +22,7 @@ public interface IBookService
 {
     Task<List<BookResponce>>GetAllAsync(CancellationToken cancellationToken = default);
  Task<ServiceResult<BookResponce>> CreateAsync(CreateBookRequest request, CancellationToken cancellationToken = default);
-Task<ServiceResult<Task<bool>>> UpdateAsync(UpdateBookRequest request, CancellationToken cancellationToken = default);
+ Task<ServiceResult<bool>> UpdateAsync(int id, UpdateBookRequest request, CancellationToken cancellationToken = default);
  Task<ServiceResult<bool>> DeleteAsync(int id, CancellationToken cancellationToken = default);
 Task<ServiceResult<BookResponce>>GetByIdAsync(int id, CancellationToken cancellationToken = default);
 
