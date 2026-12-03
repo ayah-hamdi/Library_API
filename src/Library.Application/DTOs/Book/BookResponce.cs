@@ -1,6 +1,6 @@
 namespace Library.Application.DTOs.Book;
 
-public class BookResponce
+public record BookResponce
 {
     public int Id { get; init; }
     public string Title { get; init; } =string.Empty;
