@@ -4,7 +4,7 @@ using Library.Application.Interfaces.Repository;
 using Library.Application.Interfaces.Services;
 using Library.Domain.Entities;
 
-namespace Library.Infrastructure.Services;
+namespace Library.Application.Services;
 
 public class BookService : IBookService
 {

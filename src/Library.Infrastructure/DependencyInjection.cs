@@ -3,8 +3,8 @@ using Library.Application.Interfaces.Services;
 using Library.Application.Services;
 using Library.Infrastructure.Presistence;
 using Library.Infrastructure.Repositories;
-using Library.Infrastructure.Services;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 
 namespace Library.Infrastructure;
@@ -12,17 +12,14 @@ namespace Library.Infrastructure;
 public static class DependencyInjection
 {
     public static IServiceCollection AddInfrastructure(
-        this IServiceCollection services,
-        string connectionString)
+        this IServiceCollection services,IConfiguration configuration)
     {
+                            
         services.AddDbContext<LibraryDbContext>(options =>
-            options.UseNpgsql(connectionString));
-
+            options.UseNpgsql(configuration.GetConnectionString("DefaultConnection")));
         services.AddScoped<IAuthorRepository, AuthorRepository>();
         services.AddScoped<IBookRepository, BookRepository>();
 
-        services.AddScoped<IAuthorService, AuthorService>();
-        services.AddScoped<IBookService, BookService>();
 
         return services;
     }
