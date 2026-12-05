@@ -1,3 +1,4 @@
+using FluentValidation;
 using Library.Application.DTOs.Book;
 using Library.Application.Interfaces.Repository;
 using Library.Application.Interfaces.Services;
@@ -9,11 +10,16 @@ public class BookService : IBookService
 {
     private readonly IBookRepository _bookRepository;
     private readonly IAuthorRepository _authorRepository;
+    private readonly IValidator<CreateBookRequest> _createBookValidator;
 
-    public BookService(IBookRepository bookRepository, IAuthorRepository authorRepository)
+    public BookService(
+        IBookRepository bookRepository,
+        IAuthorRepository authorRepository,
+        IValidator<CreateBookRequest> createBookValidator)
     {
         _bookRepository = bookRepository;
         _authorRepository = authorRepository;
+        _createBookValidator = createBookValidator;
     }
 
     public async Task<List<BookResponce>> GetAllAsync(CancellationToken cancellationToken = default)
@@ -37,6 +43,13 @@ public class BookService : IBookService
 
     public async Task<ServiceResult<BookResponce>> CreateAsync(CreateBookRequest request, CancellationToken cancellationToken = default)
     {
+        var validationResult = await _createBookValidator.ValidateAsync(request, cancellationToken);
+        if (!validationResult.IsValid)
+        {
+            var errors = string.Join(" | ", validationResult.Errors.Select(e => e.ErrorMessage).ToList());
+            return ServiceResult<BookResponce>.Fail(ServiceError.Validation, errors);
+        }
+
         if (request.PublishedYear > DateTime.UtcNow.Year)
         {
             return ServiceResult<BookResponce>.Fail(ServiceError.Validation, "Published year cannot be in the future.");

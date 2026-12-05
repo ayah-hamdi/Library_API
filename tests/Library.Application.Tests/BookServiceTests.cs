@@ -1,3 +1,4 @@
+using FluentValidation;
 using Library.Application.DTOs.Book;
 using Library.Application.Interfaces.Repository;
 using Library.Application.Interfaces.Services;
@@ -17,7 +18,7 @@ public class BookServiceTests
     public BookServiceTests()
     {
         // عدّلي الـ namespace إذا كان BookService في Library.Infrastructure.Services أو Library.Application.Services
-        _sut = new BookService(_bookRepository, _authorRepository);
+        _sut = new BookService(_bookRepository, _authorRepository,Substitute.For<IValidator<CreateBookRequest>>());
     }
 
     [Fact]

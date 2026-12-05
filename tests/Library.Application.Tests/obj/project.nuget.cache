@@ -1,11 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "DJRWnUKm6u4=",
+  "dgSpecHash": "zoc6U3VV7CA=",
   "success": true,
   "projectFilePath": "/Users/apple/RiderProjects/Library_API/tests/Library.Application.Tests/Library.Application.Tests.csproj",
   "expectedPackageFiles": [
     "/Users/apple/.nuget/packages/castle.core/5.1.1/castle.core.5.1.1.nupkg.sha512",
     "/Users/apple/.nuget/packages/coverlet.collector/6.0.0/coverlet.collector.6.0.0.nupkg.sha512",
+    "/Users/apple/.nuget/packages/fluentvalidation/12.2.0/fluentvalidation.12.2.0.nupkg.sha512",
+    "/Users/apple/.nuget/packages/fluentvalidation.dependencyinjectionextensions/12.2.0/fluentvalidation.dependencyinjectionextensions.12.2.0.nupkg.sha512",
     "/Users/apple/.nuget/packages/microsoft.codecoverage/17.8.0/microsoft.codecoverage.17.8.0.nupkg.sha512",
     "/Users/apple/.nuget/packages/microsoft.entityframeworkcore/8.0.10/microsoft.entityframeworkcore.8.0.10.nupkg.sha512",
     "/Users/apple/.nuget/packages/microsoft.entityframeworkcore.abstractions/8.0.10/microsoft.entityframeworkcore.abstractions.8.0.10.nupkg.sha512",

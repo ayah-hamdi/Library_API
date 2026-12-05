@@ -1,9 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "aDus2L4mzno=",
+  "dgSpecHash": "duTYaI0uqZk=",
   "success": true,
   "projectFilePath": "/Users/apple/RiderProjects/Library_API/src/Library.Application/Library.Application.csproj",
   "expectedPackageFiles": [
+    "/Users/apple/.nuget/packages/fluentvalidation/12.2.0/fluentvalidation.12.2.0.nupkg.sha512",
+    "/Users/apple/.nuget/packages/fluentvalidation.dependencyinjectionextensions/12.2.0/fluentvalidation.dependencyinjectionextensions.12.2.0.nupkg.sha512",
     "/Users/apple/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/8.0.2/microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512"
   ],
   "logs": []
