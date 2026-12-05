@@ -1,8 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "8dLvPctsUYw=",
+  "dgSpecHash": "8hWkQpNBzgk=",
   "success": true,
   "projectFilePath": "/Users/apple/RiderProjects/Library_API/src/Library.Application/Library.Application.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "/Users/apple/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/8.0.2/microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512"
+  ],
   "logs": []
 }
